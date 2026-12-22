@@ -10,4 +10,5 @@ A CLI racing simulation written in Java as part of an Object-Oriented Programmin
 ## How to Run
 
 javac *.java
+
 java RacingGame
